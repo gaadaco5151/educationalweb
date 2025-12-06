@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    background: #0275d8;
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+}
+
+nav a{
+    margin: 0 10px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    align-items: center;
+}
+
+.hero{
+    background: url('https://source.unsplash.com/1600x600/?education,learning') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero .btn{
+    background: #ff9800;
+    padding: 12px 28px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.about, .contact{
+    padding: 40px;
+    text-align: center;
+}
+
+.courses{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px;
+}
+
+.course-box{
+    border: 1px solid #a3bee8;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.course-box button{
+    background: #0275d8;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.contact form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+
+.contact input, .contact textarea{
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+footer{
+    background: #ff9800;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    margin-top: 40px;
+}
+.course-box img{
+    width: 100px;
+    height: 100px;
+    border: 2px solid white;
+ border-radius: 20%;
+}
